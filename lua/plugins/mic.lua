@@ -192,7 +192,7 @@ return {
             settings = {
               logLevel = "info", -- to override lazyvim setting
               configuration = vim.fn.expand("~/.config/nvim/lua/plugins/ruff.toml"),
-              lineLength = line_length,
+              lineLength = line_length, -- did not put line length setting in ruff.toml, favour shared variable
             },
           },
         },
