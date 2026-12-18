@@ -5,6 +5,11 @@
 - Missing markdown file rename support from marksman LSP
   - [Github issue](https://github.com/artempyanykh/marksman/issues/153)
 
+## v2.9.7
+
+- fix!(LazyVim): Update to LazyVim 16.0.3 due to flash plugin incompatibility in nvim 0.13
+- docs(ruff): Additional comments on ruff line length
+
 ## v2.9.6
 
 - feat(extras): add yaml language extras
